@@ -1,0 +1,755 @@
+
+@font-face {
+  font-family: 'Mabry pro';
+  src: url('/fonts/MabryPro-Black.ttf') format('ttf'),
+       url('/fonts/MabryPro-BlackItalic.ttf') format('ttf'),
+       url('/fonts/MabryPro-Bold.ttf') format('ttf'),
+       url('/fonts/MabryPro-Regular.ttf') format('ttf'),
+       url('/fonts/MabryPro-Light.ttf') format('ttf'),
+       url('/fonts/MabryPro-Medium.ttf') format('ttf'),;
+}
+
+
+body{
+  overflow-y: scroll;
+  overflow-x: hidden;
+  font-family: 'Mabry pro';
+  margin: 0;
+  padding: 0;
+  
+}
+/*PAGE HEADER STARTS HERE*/
+/*logo*/
+.quidax-logo{
+  width: 120px;
+  
+}
+/*logo ends*/
+  
+header {
+  display: flex;
+  gap: 50px;
+  position: relative;
+  align-items: center;
+  justify-content:;
+  padding: 20px 150px;
+  font-weight: bolder;
+  color: rgb(76,74,85, 1);
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  top: 0;
+  background-color: white;
+}
+
+.navbar {
+  display: flex;
+  gap: 60px;
+  transform: translateX(25px);
+}
+.navbar a{
+  color: rgb(76,74,85, 1);
+  text-decoration: none;
+  transition: 0.1s;
+  cursor: pointer;
+}
+.hamburger{
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+.nav-item{
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+.navbar li:hover{
+  color: #ec5da0;
+  
+}
+.trade-drop:hover{
+  color: #ec5da0;
+  transform: rotate(-180deg);
+}
+.drop-down{
+  transition: .5s;
+}
+.drop-down:hover{
+  color: #ec5da0;
+  transform: rotate(-180deg);
+}
+
+/*.dropdown-content{
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  list-style: none;
+  color: rgb(66, 66, 66);
+  font-weight: 400;
+  font-size: 16px;
+  font-family:  Mabry Pro;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgb(92, 92, 92);
+  z-index: 1000;
+  
+}
+.navbar:hover .dropdown-content{
+  display: block;
+}
+*/
+
+
+.signinup{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  transform: translateX(80px);
+  
+}
+
+.btn1{
+  background-color: rgb(97, 0, 165);
+  padding: 18px 50px;
+  font-size: 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border:0px;
+  cursor: pointer;
+}
+.btn1:hover{
+  background-color: rgb(27, 235, 106);
+}
+
+/*PAGE HEADER STOPS HERE*/
+
+
+/*BUY AND SELL SECTION STARTS HERE*/
+h1{
+
+  font-size: 65px;
+  margin-top: 120px;
+  font-weight: 700;
+  margin-bottom: 0px;
+  line-height: 70px;
+  font-size: 65px;
+  color: rgb(32,23,73);
+}
+#simple{
+  margin-top: 30px;
+  color: #4C5E65;
+  font-weight: 400;
+}
+
+.herosection{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 150px 0;
+}
+
+
+.herosection-right{
+  width: 100%;
+
+}
+.herosection-form{
+  margin-top: 50px;
+  display: flex;
+  gap: 10px;
+}
+.herosection input{
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  padding: 18px 30px;
+  background-color: #f7f4f4;
+  color: rgb(77, 77, 77);
+  outline: none ;
+  text-align: left;
+  font-size: 16px;
+}
+.herosection input:focus{
+  border: 1px solid #d8d8d8;
+  outline: 1px solid rgb(97, 0, 165)
+
+}
+.herosection button{
+  background-color: rgb(97, 0, 165);
+  padding: 18px 50px;
+  font-size: 15px;
+  border-radius: 8px;
+  font-weight: bolder;
+  color: rgb(255, 255, 255);
+  border:0px;
+  cursor: pointer;
+}
+.herosection-form button:hover{
+  background-color: rgb(27, 235, 106);
+} 
+
+.herosection-img{
+margin-top: 100px;
+}
+
+.download{
+  margin-top: 50px;
+}
+.download img{
+  width: 30%;
+}
+/*BUY AND SELL SECTION STOPS HERE*/
+
+/**SLIDESHOW STYLE ***/
+.slide-show{
+ display: flex;
+ flex-direction: row;
+ gap: 10px;
+ overflow-x: scroll;
+ scrollbar-width: thin;
+ 
+}
+.slide{
+  padding: 50px 150px 0;
+  width: 80%;
+}
+
+.slide-show img{
+  width:300px;
+  height:120px;
+  border-radius: 10px;
+  border: #f7f4f4 0px solid;
+  transition: 0.1s;
+ 
+}
+.slide-show img:hover{
+  opacity: 0.7;
+
+}
+/**SLIDESHOW STYLE ENDS ***/
+
+
+
+/********** What's the market saying? ************/
+
+.market-nav{
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+ align-items: center;
+ padding: 0px 50px;
+
+ 
+}
+.market h1{
+  font-size: 35px;
+  font-weight: 700;
+  padding: 0 150px;
+}
+.market-btn ul{
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  padding: 0px 90px;
+  
+}
+
+
+.market-btn button{
+  appearance: none;
+  border: none;
+  background: transparent;
+  padding: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  color: rgb(44, 44, 44);
+  cursor: pointer;
+  
+}
+
+.market-btn button:hover{
+  border-bottom: 3px solid rgb(97, 0, 165);
+  color: rgb(97, 0, 165);
+}
+
+
+.searchbox{
+  border: 1px solid rgb(240, 239, 239);
+  border-radius: 8px;
+  padding: 12px 60px 12px 13px ;
+  background-color: #fafafa;
+  color: rgb(77, 77, 77);
+  font-size: 15px;
+  font-weight: 400;
+  outline: none;
+  margin-right: 120px;
+
+}
+
+.searchbox:focus{
+  border: 1px solid #d8d8d8;
+  outline: 1px solid rgb(97, 0, 165)
+}
+/********** TABLE STYLING ************/
+.tableone{
+  border-radius: 2em;
+  border-collapse:separate;
+  border-spacing: 0px;
+  overflow: hidden;
+  border: solid 1px rgb(211, 209, 209);
+  width: 80%;
+  margin-left: 150px;
+  cursor: pointer;
+  
+}
+
+#coin-abbr{
+  font-size: 22px;
+  color: rgb(21, 21, 86);
+}
+.tableone th{
+  font-size: 15px;
+  font-weight: bold;
+  color: rgb(32,23,73);
+  
+}
+.tableone th, td {
+  text-align: left;
+  padding: 25px 50px;
+  border-bottom: 1px solid rgb(211, 209, 209);
+  
+}
+
+
+.tableone tr{
+  border: 1px solid rgb(224, 237, 237);
+}
+.tableone tr:nth-child(1) {
+  background-color: #f2f2f2;
+}
+
+.tableone tr:hover {
+  background-color: #f2f2f2;
+}
+.tableone tr:nth-child(5) {
+  background-color: white;
+ 
+}
+.tableone tr:nth-child(1) {
+  background-color: #f2f2f2;
+}
+
+.table-button{
+  background-color: rgb(97, 0, 165);
+  padding-top: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 10px;
+  font-size: 13px;
+  border-radius: 120px;
+  font-weight: bold;
+  color: rgb(255,255,255);
+  border: 0px;
+  cursor: pointer;
+}
+.table-button a{
+  color: white;
+  text-decoration: none;
+  font-weight: 800;
+}
+.table-button:hover{
+  background-color: rgb(27,235,106);
+}
+
+.coinlogo{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.change{
+  gap: 15px;
+  display: flex;
+  align-items: center;
+}
+.see-more td{
+  border: none;
+}
+.see-more a{
+  color: rgb(97, 0, 165);
+  font-weight: 800;
+  font-size: 24px;
+  text-align: center;
+  text-decoration: none;
+} 
+/********** TABLE STYLING ************/
+
+/**********What's the market saying? ENDS************/
+
+
+/********** WHY QUIDAX SECTION START ************/
+.why-quidax{
+  background-color:  #f2f2ec ;
+  border: 0px solid  #f2f2ec ;
+  width: 100%;
+  height: 100vh;
+  padding: 0px 100px 60px;
+  display: flex;
+  align-items: center;
+  color:rgb(32,23,73) ;
+
+}
+.alltext{
+  margin-top: 0px;
+}
+
+.why-quidax-texts h2{
+  font-size: 40px;
+  color: rgb(32,23,73);
+}
+.why-quidax-img{
+  width: 90%;
+  margin-top: 180px;
+  margin-left: 40px;
+  
+}
+
+.why-quidax-texts-col{
+  display: grid;
+  grid-template-columns: 300px 300px;
+  grid-template-rows: 300px;
+  margin-top: 50px;
+  margin-right: 150px;
+  line-height: 25px;
+ 
+}
+
+.fast-transactions{
+  padding-bottom: 30px;
+}
+.tons{
+  padding-bottom: 30px;
+}
+/********** WHY QUIDAX SECTION ENDS ************/
+
+/********** LICENSE SECTION START ************/
+.license-section{
+  background-color:rgb(97, 0, 165);
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  align-items: center;
+  padding: 80px 140px;
+  background-size: cover;
+  background-position: center;
+ 
+}
+.license-section-texts{
+  display: block;
+}
+.license-section-maintext{
+  color: white;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 60px;
+}
+.license-section-img{
+  width: 35%;
+}
+.license-section-subtext{
+  color: rgb(240, 220, 255);
+  font-size: 23px;
+  margin-top:0px;
+}
+/********** LICENSE SECTION ENDS ************/
+
+/********** PRODUCTS SECTION STARTS ************/
+
+.Product-section{
+  padding: 0px 140px;
+  
+}
+
+.productbox{
+  display: grid;
+  grid-template-columns: 400px 400px  400px 400px  400px 400px;
+  gap: 20px;
+  overflow-x: scroll;
+  scrollbar-width:thin;
+  width: 100%;
+  
+}
+#prodcut-main-text{
+  font-size: 50px;
+  font-weight: 600;
+  color: rgb(32,23,73);
+  
+}
+#product-subtext{
+  color: rgb(88, 87, 87);
+  font-size: 17px;
+  font-weight: 500;
+  margin-top:-40px ;
+ 
+}
+
+.productbox img{
+  width: 150px;
+}
+.productbox h5{
+  color: 150px;
+  color: rgb(32,23,73);
+  font-size: 27px;
+  font-weight: bold ;
+  
+}
+
+.productbox p{
+  font-size: 16px;
+  color: #404041;
+}
+
+#link {
+  font-weight: 700;
+  font-size: 19px;
+  color: rgb(97, 0, 165);
+  text-decoration: underline;
+}
+
+
+.box2{
+  background-color: rgb(242, 235, 254);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.box3{
+  background-color: rgb(242, 242, 236);
+  border-radius: 10px;
+  padding: 25px;
+}
+.box4{
+  background-color: rgb(227, 243, 254);
+  border-radius: 10px;
+  padding: 25px;
+}
+.box5{
+  background-color: rgb(247, 247, 247);
+  border-radius: 10px;
+  padding: 25px;
+}
+.box6{
+  background-color: rgb(255, 241, 225);
+  border-radius: 10px;
+  padding: 25px;
+}
+.box7{
+  background-color: rgb(252, 238, 242);
+  border-radius: 10px;
+  padding: 25px;
+}
+/********** PRODUCTS SECTION ENDS ************/
+
+/********************** REVIEW SECTION *********************/
+
+.reviewsection{
+  background-color: rgb(245, 242, 242);
+  width: 100%;
+  padding: 0px 140px 50px;
+
+}
+
+.reviews{
+ display: flex;
+ gap: 80px;
+ 
+}
+
+.reviewsection img{
+  width: 50px;
+  height: 50px;
+  padding: 20px 20px 0px 0px;
+}
+
+.colon{
+  color: #EC5DA0;
+  padding: 0;
+  margin-bottom: 0;
+}
+.maintext{
+  
+  margin-top: -100px;
+
+}
+h3[lang=en]{
+  font-size: 23px;
+  color: rgb(32,23,73);
+}
+
+.review-comment{
+  display: inline-flex;
+
+}
+
+.review-comment p{
+  font-size: 16px;
+  color: #232324;
+  line-height: 23px;
+}
+
+/********************** REVIEW SECTION ENDS *********************/
+
+/********************** portal-to-cryptocurrency starts *********************/
+
+.portal-to-cryptocurrency-section{
+  background-color: #EC5DA0;
+  width: 100%;
+  display: flex;
+  gap: 50px;
+  flex-direction: row;
+  align-items: center;
+  padding: 50px 150px 50px;
+  
+}
+.texts-and-download{
+ 
+}
+
+#portal{
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 55px;
+  transform: translateY(20px);
+}
+
+#portalsubtext{
+  color: rgb(255, 255, 255);
+  font-size: 15px;
+  font-weight: 400;
+  
+
+}
+#downloads-icon img{
+  width: 30%;
+  display: inline-flex;
+}
+
+.pinkphone{
+ transform: translateY(55px);
+}
+/********************** Portal-to-cryptocurrency ends *********************/
+
+/*********************** GET IN TOUCH SECTION***************************/
+.getintouch{
+  padding: 30px 150px 50px;
+}
+
+.getintouch-maintext{
+  font-size: 50px;
+  font-weight: 700;
+  color: rgb(32,23,73);
+}
+
+.getintouch-col{
+  display: flex;
+  gap: 120px;
+}
+.getintouch-col a{
+  color:rgb(32,23,73) ;
+  text-decoration: none;
+}
+
+.getintouch-col h4{
+  color:rgb(32,23,73) ;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 800;
+}
+/*********************** GET IN TOUCH SECTION ENDS***************************/
+
+/*********************** FOOTER STARTS***************************/
+footer{
+  background-color: rgb(97, 0, 165);
+  color: white;
+  padding: 60px 150px 0px;
+
+}
+.footer-container{
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+.logo-side p{
+  line-height: 25px;
+  font-weight: 400;
+}
+
+.quidax-footer-logo{
+  transform: translateY(20px);
+}
+.socialmedia-icons{
+  display: flex;
+  gap: 10px;
+}
+footer li{
+  list-style: none;
+  line-height: 40px;
+  font-weight: 400;
+}
+footer a{
+  text-decoration: none;
+  color: white;
+}
+.heading{
+  font-size: 20px;
+  font-weight: 800;
+}
+.disclaimer{
+  font-weight: 400;
+  transform: translateX(280px);
+  
+  
+}
+hr{
+  height: 1px;
+  border: none;
+  background-color: white;
+  transform: translateX(-125px);
+ 
+}
+/*********************** FOOTER ENDS***************************/
+
+
+
+/* Phones */
+@media (max-width:600px){
+  .navbar {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  .herosection{
+  display: block;
+  align-items: center;
+  padding: 60px;
+}
+  .herosection-img{
+  display: none;
+}
+  .herosection-right{
+    display: block;
+    align-content: center;
+    justify-content: center;
+  }
+}
+
+/* Tablets */
+@media (max-width:1024px){
+
+}
